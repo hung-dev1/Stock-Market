@@ -1,0 +1,127 @@
+.data-table-container {
+  overflow-x: auto;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-primary);
+}
+
+.tv-data-table {
+  width: 100%;
+  border-collapse: collapse;
+  white-space: nowrap;
+}
+
+.tv-data-table th {
+  color: var(--text-secondary);
+  font-weight: 500;
+  font-size: 13px;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border-color);
+  background-color: var(--bg-primary);
+  position: sticky;
+  top: 0;
+}
+
+.tv-data-table td {
+  padding: 10px 16px;
+  border-bottom: 1px solid var(--border-color);
+  color: var(--text-primary);
+  font-size: 14px;
+}
+
+.tv-data-table tbody tr {
+  transition: background-color 0.2s;
+  cursor: pointer;
+}
+
+.tv-data-table tbody tr:hover {
+  background-color: var(--border-color-hover);
+}
+
+.align-left {
+  text-align: left;
+}
+
+.align-right {
+  text-align: right;
+}
+
+.font-medium {
+  font-weight: 500;
+}
+
+.ticker-cell {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.ticker-icon {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  object-fit: cover;
+  background-color: var(--bg-tertiary);
+}
+
+.ticker-symbol {
+  font-weight: 600;
+  color: var(--color-blue);
+}
+
+.ticker-desc {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.chg-pill {
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-weight: 500;
+  font-size: 13px;
+}
+
+.chg-pill.positive {
+  background-color: var(--color-green-bg);
+  color: var(--color-green);
+}
+
+.chg-pill.negative {
+  background-color: var(--color-red-bg);
+  color: var(--color-red);
+}
+
+.tv-data-table td.positive {
+  color: var(--color-green);
+}
+
+.tv-data-table td.negative {
+  color: var(--color-red);
+}
+
+.rating-pill {
+  font-size: 12px;
+  font-weight: 500;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.rating-pill.strong-buy {
+  color: var(--color-green);
+}
+
+.rating-pill.buy {
+  color: #089981;
+}
+
+.rating-pill.sell {
+  color: var(--color-red);
+}
+
+.rating-pill.strong-sell {
+  color: #F23645;
+}
+
+.rating-pill.neutral {
+  color: var(--text-secondary);
+}

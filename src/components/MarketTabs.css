@@ -1,0 +1,40 @@
+.market-tabs-container {
+  padding: 0 24px;
+  border-bottom: 1px solid var(--border-color);
+  background-color: var(--bg-primary);
+}
+
+.tabs-list {
+  display: flex;
+  gap: 24px;
+}
+
+.tab-item {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  padding: 16px 0;
+  position: relative;
+  transition: color 0.2s;
+}
+
+.tab-item:hover {
+  color: var(--text-primary);
+}
+
+.tab-item.active {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.tab-item.active::after {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background-color: var(--color-blue);
+  border-top-left-radius: 2px;
+  border-top-right-radius: 2px;
+}

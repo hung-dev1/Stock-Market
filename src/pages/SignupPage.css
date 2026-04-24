@@ -1,0 +1,2 @@
+/* Reusing LoginPage.css for the signup page as the layout is identical */
+@import './LoginPage.css';

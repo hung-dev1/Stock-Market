@@ -29,7 +29,7 @@
 }
 
 .markets-header-section {
-  padding: 24px 24px 0 24px;
+  padding: 16px 16px 0 16px;
 }
 
 @media (min-width: 1024px) {
@@ -56,7 +56,13 @@
 }
 
 .markets-table-wrapper {
-  padding: 24px;
+  padding: 16px;
+}
+
+@media (min-width: 1024px) {
+  .markets-table-wrapper {
+    padding: 24px;
+  }
 }
 
 .table-header-info {
@@ -90,14 +96,15 @@
   width: 100%;
   display: flex;
   flex-direction: column;
-  gap: 24px;
-  padding: 24px;
+  gap: 16px;
+  padding: 16px;
 }
 
 @media (min-width: 1024px) {
   .markets-sidebar {
     width: 320px;
     flex-shrink: 0;
+    gap: 24px;
     padding: 0;
   }
 }

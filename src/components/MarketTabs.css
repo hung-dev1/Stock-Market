@@ -7,6 +7,13 @@
 .tabs-list {
   display: flex;
   gap: 24px;
+  overflow-x: auto;
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE and Edge */
+}
+
+.tabs-list::-webkit-scrollbar {
+  display: none; /* Safari and Chrome */
 }
 
 .tab-item {
@@ -16,6 +23,8 @@
   padding: 16px 0;
   position: relative;
   transition: color 0.2s;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .tab-item:hover {

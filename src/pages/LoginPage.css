@@ -51,10 +51,16 @@
   background: var(--bg-secondary);
   border: 1px solid var(--border-color);
   border-radius: 16px;
-  padding: 40px;
+  padding: 24px;
   box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
+}
+
+@media (min-width: 768px) {
+  .login-card {
+    padding: 40px;
+  }
 }
 
 .login-header {

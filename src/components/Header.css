@@ -28,6 +28,10 @@
   transition: background-color 0.2s ease;
 }
 
+.menu-icon-btn {
+  display: none; /* Hidden by default on desktop */
+}
+
 .tv-icon-button:hover {
   background-color: var(--bg-secondary);
 }
@@ -59,6 +63,22 @@
 @media (max-width: 1024px) {
   .tv-nav-links {
     display: none;
+  }
+
+  .menu-icon-btn {
+    display: flex;
+  }
+  
+  .tv-search-bar {
+    min-width: 160px;
+  }
+  
+  .search-shortcut {
+    display: none;
+  }
+  
+  .tv-header-left, .tv-header-right {
+    gap: 12px;
   }
 }
 
@@ -134,5 +154,131 @@
 }
 
 .signup-btn:hover {
+  background-color: #1E4BD8;
+}
+
+/* Responsive adjustments for Header */
+@media (max-width: 768px) {
+  .tv-header {
+    padding: 0 16px;
+  }
+  
+  .tv-header-left, .tv-header-right {
+    gap: 8px;
+  }
+
+  .tv-logo-text {
+    display: none;
+  }
+
+  .tv-search-bar span, .search-shortcut {
+    display: none;
+  }
+
+  .tv-search-bar {
+    min-width: unset;
+    padding: 8px;
+    border: none;
+    background-color: transparent;
+  }
+  
+  .tv-search-bar:hover {
+    background-color: var(--bg-secondary);
+  }
+
+  .login-btn, .signup-btn {
+    padding: 6px 12px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .login-btn, .signup-btn {
+    display: none;
+  }
+  
+  .tv-header-left, .tv-header-right {
+    gap: 4px;
+  }
+  
+  .tv-icon-button {
+    width: 36px;
+    height: 36px;
+  }
+}
+
+/* Mobile Menu Styles */
+.tv-mobile-menu {
+  position: absolute;
+  top: 64px;
+  left: 0;
+  width: 100%;
+  background-color: var(--bg-primary);
+  border-bottom: 1px solid var(--border-color);
+  display: flex;
+  flex-direction: column;
+  padding: 16px 24px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+  z-index: 99;
+  animation: slideDown 0.2s ease-out;
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.tv-mobile-nav-links {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.tv-mobile-nav-item {
+  color: var(--text-primary);
+  font-size: 16px;
+  font-weight: 500;
+  padding: 12px 16px;
+  border-radius: 8px;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.tv-mobile-nav-item:hover, .tv-mobile-nav-item.active {
+  background-color: var(--bg-secondary);
+  color: var(--color-blue);
+}
+
+.tv-mobile-auth {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.login-btn-mobile {
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+  font-weight: 600;
+  font-size: 15px;
+  padding: 12px;
+  border-radius: 6px;
+  transition: background-color 0.2s;
+}
+
+.login-btn-mobile:hover {
+  background-color: var(--border-color-hover);
+}
+
+.signup-btn-mobile {
+  background-color: var(--color-blue);
+  color: white;
+  font-weight: 600;
+  font-size: 15px;
+  padding: 12px;
+  border-radius: 6px;
+  transition: background-color 0.2s;
+}
+
+.signup-btn-mobile:hover {
   background-color: #1E4BD8;
 }
